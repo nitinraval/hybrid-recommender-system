@@ -1,0 +1,1 @@
+print('BERT model placeholder')
